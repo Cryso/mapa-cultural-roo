@@ -1,0 +1,412 @@
+[
+  {
+    "id": "museu-rosa-bororo",
+    "name": "Museu Municipal Rosa Bororo",
+    "category": "Patrimônio histórico",
+    "description": "Museu público dedicado à memória de Rondonópolis, com acervo ligado à história local e a Marechal Rondon.",
+    "history": "O prédio foi construído em 1954 e abrigou a primeira Prefeitura e a primeira Câmara Municipal. O museu foi fundado em 1997 e homenageia Cibáe Modojebádo, conhecida como Rosa Bororo.",
+    "address": "Av. Cuiabá com Rua Arnaldo Estêvão — em frente à Praça Brasil, Centro",
+    "coordinates": [
+      -16.467687,
+      -54.637666
+    ],
+    "coordinateNote": "Coordenada publicada no Cadastro Nacional de Museus (Ibram).",
+    "sources": [
+      {
+        "label": "Cadastro Nacional de Museus — Ibram",
+        "url": "https://cadastro.museus.gov.br/museus/museu-rosa-bororo/"
+      },
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      }
+    ]
+  },
+  {
+    "id": "casario",
+    "name": "Casario / Parque das Águas",
+    "category": "Patrimônio histórico",
+    "isSevenWonder": true,
+    "description": "Conjunto histórico às margens do Rio Vermelho, reconhecido como marco da ocupação urbana de Rondonópolis.",
+    "history": "A Prefeitura descreve o Casario como um conjunto de 24 casas de adobe e alvenaria; a primeira construção data de 1930. Casario e Parque das Águas foram agrupados como uma das Sete Maravilhas na votação popular de 2007.",
+    "address": "Centro, às margens do Rio Vermelho — Rondonópolis/MT",
+    "coordinates": [
+      -16.4773111,
+      -54.6348625
+    ],
+    "coordinateNote": "Ponto do Casario mapeado no OpenStreetMap; o parque fica a curta distância.",
+    "sources": [
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      },
+      {
+        "label": "OpenStreetMap — Casario",
+        "url": "https://www.openstreetmap.org/way/494904128"
+      }
+    ]
+  },
+  {
+    "id": "parque-exposicoes",
+    "name": "Parque de Exposições",
+    "category": "Espaços culturais",
+    "description": "Espaço de eventos da cidade e sede da Exposul, com estrutura para exposições, rodeios e shows.",
+    "history": "A Prefeitura registra o parque como um dos principais espaços de eventos de Rondonópolis e sede da Exposul.",
+    "address": "Rondonópolis — MT",
+    "coordinates": [
+      -16.4603071,
+      -54.5659476
+    ],
+    "coordinateNote": "Localização mapeada como área do parque no OpenStreetMap.",
+    "sources": [
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      },
+      {
+        "label": "OpenStreetMap — Parque de Exposições",
+        "url": "https://www.openstreetmap.org/relation/13039044"
+      }
+    ]
+  },
+  {
+    "id": "palacio-cidadania",
+    "name": "Palácio da Cidadania Cândido Borges Leal Jr.",
+    "category": "Patrimônio e arquitetura",
+    "isSevenWonder": true,
+    "description": "Sede do Poder Executivo municipal, conhecida pela arquitetura pós-moderna e pelas formas arredondadas e futuristas.",
+    "history": "O edifício foi escolhido como uma das Sete Maravilhas de Rondonópolis na votação popular de 2007.",
+    "address": "Av. Duque de Caxias, 1000 — Vila Aurora, Rondonópolis/MT, 78740-022",
+    "coordinates": [
+      -16.4711324,
+      -54.6181655
+    ],
+    "coordinateNote": "Marcador aproximado no trecho da Avenida Duque de Caxias; a coordenada consultada representa o logradouro, não a entrada do prédio.",
+    "sources": [
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      },
+      {
+        "label": "Endereço institucional — Prefeitura de Rondonópolis",
+        "url": "https://www.rondonopolis.mt.gov.br/noticias/secretaria-municipal-de-planejamento-realiza-audiencia-publica-sobre-a-ldo-em-26-de-julho/"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      }
+    ]
+  },
+  {
+    "id": "rio-vermelho-vivo",
+    "name": "Centro de Eventos Rio Vermelho Vivo / Parque das Águas",
+    "category": "Espaços culturais",
+    "description": "Espaço municipal voltado a eventos comunitários, associado ao Parque das Águas e ao Rio Vermelho.",
+    "history": "A Prefeitura descreve o Centro de Eventos como um local criado para receber eventos da comunidade, com vista para o Rio Vermelho. O Parque das Águas recebe atividades esportivas e culturais da cidade.",
+    "address": "Parque das Águas, Av. Dom Wunibaldo, 62–176 — Centro, Rondonópolis/MT, 78700-010",
+    "coordinates": [
+      -16.4780189,
+      -54.6335856
+    ],
+    "coordinateNote": "O marcador indica a área do Parque das Águas; a posição individual do monumento não está georreferenciada nesta base.",
+    "sources": [
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      },
+      {
+        "label": "Parque das Águas — Prefeitura de Rondonópolis",
+        "url": "https://www.rondonopolis.mt.gov.br/gcom/noticias/festival-de-ferias-agita-o-domingo-de-aniversario-no-parque-das-aguas/"
+      },
+      {
+        "label": "OpenStreetMap — Parque das Águas",
+        "url": "https://www.openstreetmap.org/way/494904130"
+      }
+    ]
+  },
+  {
+    "id": "centro-cultural-jose-sobrinho",
+    "name": "Centro Cultural José Sobrinho",
+    "category": "Espaços culturais",
+    "description": "Espaço municipal para oficinas, exposições, cursos e apresentações de artistas locais.",
+    "history": "O Centro é um dos locais de realização de atividades culturais e aulas de linguagens artísticas promovidas no município.",
+    "address": "R. Barão do Rio Branco, 2650 — Jardim Santa Luzia, Rondonópolis/MT, 78710-100",
+    "coordinates": [
+      -16.4582086,
+      -54.6395305
+    ],
+    "coordinateNote": "Marcador aproximado no trecho da Rua Barão do Rio Branco, no Jardim Santa Luzia; confirmar a entrada exata no local.",
+    "sources": [
+      {
+        "label": "Atrativos Culturais — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/cidade/atrativos-culturais/"
+      },
+      {
+        "label": "Endereço e atividades — Prefeitura de Rondonópolis",
+        "url": "https://rondonopolis.mt.gov.br/gcom/noticias/jose-sobrinho-tera-apresentacoes-das-diversas-modalidades-de-artes-na-semana-que-vem/"
+      },
+      {
+        "label": "OpenStreetMap — busca pelo endereço",
+        "url": "https://www.openstreetmap.org/search?query=Rua%20Bar%C3%A3o%20do%20Rio%20Branco%202650%2C%20Rondon%C3%B3polis"
+      }
+    ]
+  },
+  {
+    "id": "horto-florestal",
+    "name": "Horto Florestal / Bosque Izabel Dias Goulart",
+    "category": "Natureza e memória",
+    "isSevenWonder": true,
+    "description": "Área verde na Vila Goulart, lembrada entre as Sete Maravilhas e ligada à história de preservação ambiental da cidade.",
+    "history": "A área foi reservada para ser um bosque e transferida ao município na década de 1980 com a condição de ser preservada. O Bosque Municipal Izabel Dias Goulart homenageia a mãe do pioneiro Júlio Dias Goulart.",
+    "address": "Vila Goulart, Rondonópolis — MT",
+    "coordinates": [
+      -16.4848776,
+      -54.6375764
+    ],
+    "coordinateNote": "Ponto mapeado no OpenStreetMap para o Horto Florestal de Rondonópolis.",
+    "sources": [
+      {
+        "label": "História do Horto — Gazeta MT",
+        "url": "https://gazetamt.com.br/10/12/2013/a-origem-horto-florestal-e-espaco-para-a-pratica-de-esportes-da-populacao-rondonopolitana/"
+      },
+      {
+        "label": "Plano Diretor — Prefeitura de Rondonópolis",
+        "url": "https://www.rondonopolis.mt.gov.br/media/docs/plano-diretor/2017/Lei_Complementar_043-28-12-2006-PLANO_DIRETOR.pdf#page=39"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      },
+      {
+        "label": "OpenStreetMap — Horto Florestal",
+        "url": "https://www.openstreetmap.org/way/45415264"
+      }
+    ]
+  },
+  {
+    "id": "cidade-de-pedra",
+    "name": "Cidade de Pedra / Parque Ecológico João Basso",
+    "category": "Patrimônio arqueológico",
+    "isSevenWonder": true,
+    "isRegional": true,
+    "description": "Complexo de formações rochosas e sítios arqueológicos na RPPN Parque Ecológico João Basso, na zona rural de Rondonópolis.",
+    "history": "A área reúne formações de arenito e registros rupestres; o plano de manejo do ICMBio registra sítios arqueológicos e datações milenares. A entrada da trilha da Cidade de Pedra foi identificada no plano de manejo.",
+    "address": "RPPN Parque Ecológico João Basso — zona rural, a cerca de 70 km do perímetro urbano",
+    "coordinates": [
+      -16.525027,
+      -54.8511992
+    ],
+    "coordinateNote": "Coordenada convertida do ponto UTM indicado no plano de manejo para a entrada da trilha. A RPPN é particular; confirme autorização e condições de acesso antes de planejar visita.",
+    "sources": [
+      {
+        "label": "Plano de Manejo da RPPN — ICMBio",
+        "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/rppn-parque-ecologico-joao-basso/arquivos/plano_de_manejo_rppn_joao_bassoplanodemanejo.pdf#page=146"
+      },
+      {
+        "label": "Cidade de Pedra — Mapas MT / Secretaria Adjunta de Turismo",
+        "url": "https://mapas.mt.gov.br/espaco/609/"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      }
+    ]
+  },
+  {
+    "id": "templo-metodista",
+    "name": "Templo Metodista",
+    "category": "Arquitetura religiosa",
+    "isSevenWonder": true,
+    "description": "Templo da comunidade metodista de Rondonópolis e referência arquitetônica religiosa da cidade.",
+    "history": "Foi escolhido pelo público como uma das Sete Maravilhas de Rondonópolis em 2007. A Secretaria Municipal de Cultura também selecionou um projeto audiovisual dedicado à história local do templo em 2023.",
+    "address": "Rua Pedro Ferrer, Rondonópolis — MT",
+    "coordinates": [
+      -16.4680007,
+      -54.62495
+    ],
+    "coordinateNote": "Ponto do OpenStreetMap identificado como Igreja Metodista; a correspondência com o Templo Metodista da lista deve ser conferida localmente.",
+    "sources": [
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      },
+      {
+        "label": "Projeto sobre a história do templo — Diário Oficial de Rondonópolis",
+        "url": "https://www.rondonopolis.mt.gov.br/media/docs/edicoes/2023/November/32d21ede-5bb0-49e7-a6eb-912b2be1d52f.pdf#page=10"
+      },
+      {
+        "label": "OpenStreetMap — Igreja Metodista",
+        "url": "https://www.openstreetmap.org/way/627634543"
+      }
+    ]
+  },
+  {
+    "id": "igreja-matriz",
+    "name": "Igreja Matriz Sagrado Coração de Jesus",
+    "category": "Patrimônio histórico",
+    "isSevenWonder": true,
+    "description": "Igreja Matriz da Paróquia Sagrado Coração de Jesus, no centro de Rondonópolis.",
+    "history": "A presença franciscana na cidade remonta a 1942. A paróquia foi criada em 16 de julho de 1959; a primeira igreja de tijolos foi iniciada em 1950 e benzida em 1951.",
+    "address": "Rua Arnaldo Estêvão, 414 — Centro, Rondonópolis/MT, 78700-150",
+    "coordinates": [
+      -16.4707563,
+      -54.6308269
+    ],
+    "coordinateNote": "Ponto mapeado no OpenStreetMap para a Igreja Matriz.",
+    "sources": [
+      {
+        "label": "História e endereço — Diocese de Rondonópolis",
+        "url": "https://dioceseroogga.org.br/paroquia/paroquia-sagrado-coracao-de-jesus/"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      },
+      {
+        "label": "OpenStreetMap — Igreja Matriz",
+        "url": "https://www.openstreetmap.org/way/154910436"
+      }
+    ]
+  },
+  {
+    "id": "praca-brasil-ipe",
+    "name": "Praça Brasil / Ipê-Amarelo",
+    "category": "Praças e memória",
+    "isSevenWonder": true,
+    "description": "Praça central associada a encontros, atos cívicos e à memória do ipê-amarelo que marcou a paisagem da cidade.",
+    "history": "A Praça Brasil é reconhecida como espaço histórico de lazer e convivência. O ipê-amarelo original foi tombado como patrimônio municipal; depois de cair em um temporal em 2017, uma nova muda foi plantada no local.",
+    "address": "Rua Arnaldo Estêvão, em frente à Igreja Matriz — Centro, Rondonópolis/MT",
+    "coordinates": [
+      -16.4715081,
+      -54.6316038
+    ],
+    "coordinateNote": "O marcador representa a praça no OpenStreetMap, não a posição de uma árvore específica.",
+    "sources": [
+      {
+        "label": "História da Praça e do Ipê — material de educação patrimonial",
+        "url": "https://educapes.capes.gov.br/bitstream/capes/649756/2/DISSERTACAO_LUCIMARY_-_ENSINO_DE_HISTRIA_LOCAL_POR_MEIO_DA_EDUCAO_PATRIMONIAL.pdf#page=88"
+      },
+      {
+        "label": "Relatório técnico municipal — Sete Maravilhas",
+        "url": "https://www.rondonopolis.mt.leg.br/anexos/64a349a334c4d_Relatorio%20Tecnico%20-%20Leitura%20Tecnica%20Socioterritorial%20-%20URBANIZA%20%281%29.pdf#page=127"
+      },
+      {
+        "label": "OpenStreetMap — Praça Brasil",
+        "url": "https://www.openstreetmap.org/way/45415914"
+      }
+    ]
+  },
+  {
+    "id": "feira-gastronomica-vila-aurora",
+    "name": "Feira Gastronômica da Vila Aurora",
+    "category": "Feiras e mercados",
+    "isPointOfInterest": true,
+    "description": "Feira livre com pequenos produtores e comerciantes, reconhecida pela gastronomia local e pelo ambiente comunitário.",
+    "recommendation": "Boa escolha para provar sabores locais e conhecer o trabalho de feirantes da cidade.",
+    "address": "Av. Sothero Silva, 345–461 — Vila Aurora, Rondonópolis/MT",
+    "coordinates": [
+      -16.47458,
+      -54.62421
+    ],
+    "coordinateNote": "Marcador do mercado Feira da Vila Aurora no OpenStreetMap.",
+    "phone": null,
+    "website": "https://www.rondonopolis.mt.gov.br/noticias/feira-gastronomica-da-vila-aurora-passa-a-funcionar-tambem-as-quartas-feiras/",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Feira+Gastron%C3%B4mica+da+Vila+Aurora%2C+Rondon%C3%B3polis+MT",
+    "scheduleNote": "A Prefeitura informou funcionamento às quartas-feiras à noite e sextas-feiras; confirme a programação antes da visita.",
+    "sources": [
+      {
+        "label": "Funcionamento e contexto — Prefeitura de Rondonópolis",
+        "url": "https://www.rondonopolis.mt.gov.br/noticias/feira-gastronomica-da-vila-aurora-passa-a-funcionar-tambem-as-quartas-feiras/"
+      },
+      {
+        "label": "Localização — OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/154910473"
+      }
+    ]
+  },
+  {
+    "id": "restaurante-colher-de-pau",
+    "name": "Restaurante Colher de Pau",
+    "category": "Comida brasileira",
+    "isPointOfInterest": true,
+    "description": "Restaurante de comida caseira com buffet, opções por quilo, marmitex e churrasco no almoço.",
+    "recommendation": "Alternativa prática para almoço com comida brasileira e serviço de buffet.",
+    "address": "R. Dom Pedro II, 1327 — Centro, Rondonópolis/MT, 78700-220",
+    "coordinates": [
+      -16.4697805,
+      -54.6265114
+    ],
+    "coordinateNote": "Marcador aproximado baseado no CEP; confirme o endereço exato no link de navegação.",
+    "phone": "+5566999121418",
+    "website": "https://whats.link/restaurantecolherdepau",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurante+Colher+de+Pau%2C+Rua+Dom+Pedro+II+1327%2C+Rondon%C3%B3polis+MT",
+    "sources": [
+      {
+        "label": "Endereço, pratos e contato — perfil do estabelecimento",
+        "url": "https://www.findglocal.com/BR/Rondon%C3%B3polis/1680357295533512/Restaurante-Colher-de-Pau"
+      },
+      {
+        "label": "Referência de avaliações — Google Maps via busca",
+        "url": "https://www.google.com/maps/search/?api=1&query=Restaurante+Colher+de+Pau%2C+Rua+Dom+Pedro+II+1327%2C+Rondon%C3%B3polis+MT"
+      }
+    ]
+  },
+  {
+    "id": "pintado-na-telha",
+    "name": "Pintado na Telha",
+    "category": "Gastronomia regional",
+    "isPointOfInterest": true,
+    "description": "Restaurante regional conhecido pelo prato de peixe pintado preparado na telha.",
+    "recommendation": "Sugestão para quem quer conhecer uma preparação regional de peixe; consulte o estabelecimento sobre cardápio e horários.",
+    "address": "R. Barão do Rio Branco, 1721 — Rondonópolis/MT, 78715-209",
+    "coordinates": [
+      -16.4648,
+      -54.6375
+    ],
+    "coordinateNote": "Marcador aproximado no trecho da Rua Barão do Rio Branco; confirme a entrada no link de navegação.",
+    "phone": "+5566992410721",
+    "website": "https://www.locaisdobrasil.com.br/encontre/restaurantes/rondonopolis-mt/pintado-na-telha/6483ea41bb2ecf216d550d21",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pintado+na+Telha%2C+Rua+Bar%C3%A3o+do+Rio+Branco+1721%2C+Rondon%C3%B3polis+MT",
+    "sources": [
+      {
+        "label": "Endereço e telefone — cadastro local",
+        "url": "https://www.locaisdobrasil.com.br/encontre/restaurantes/rondonopolis-mt/pintado-na-telha/6483ea41bb2ecf216d550d21"
+      },
+      {
+        "label": "Referência de avaliações — Google Maps via busca",
+        "url": "https://www.google.com/maps/search/?api=1&query=Pintado+na+Telha%2C+Rua+Bar%C3%A3o+do+Rio+Branco+1721%2C+Rondon%C3%B3polis+MT"
+      }
+    ]
+  },
+  {
+    "id": "agua-doce-rondon-plaza",
+    "name": "Água Doce — Rondon Plaza Shopping",
+    "category": "Comida brasileira",
+    "isPointOfInterest": true,
+    "description": "Restaurante à la carte dentro do Rondon Plaza Shopping, opção conveniente para combinar refeição, compras e lazer.",
+    "recommendation": "A loja oficial lista telefone e funcionamento do shopping; confira a disponibilidade e o cardápio antes de ir.",
+    "address": "Av. Rotary Internacional, 1950 — Rondon Plaza Shopping, Parque Sagrada Família, Rondonópolis/MT",
+    "coordinates": [
+      -16.47251,
+      -54.60843
+    ],
+    "coordinateNote": "O marcador indica o prédio do Rondon Plaza Shopping, não a unidade interna do restaurante.",
+    "phone": "+5566984452020",
+    "website": "https://rondonplazashopping.com.br/?lojas=agua-doce",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%81gua+Doce+Rondon+Plaza+Shopping%2C+Rondon%C3%B3polis+MT",
+    "sources": [
+      {
+        "label": "Unidade, telefone e funcionamento — Rondon Plaza Shopping",
+        "url": "https://rondonplazashopping.com.br/?lojas=agua-doce"
+      },
+      {
+        "label": "Localização do shopping — OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/45415931"
+      }
+    ]
+  }
+]
