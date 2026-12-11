@@ -1,19 +1,19 @@
-# Como organizei o projeto
+# Arquitetura
 
 ## Aplicação
 
-Desenvolvi o Mapa Cultural ROO como um site estático com React, Vite e Leaflet. Deixei a interface em src/, o conteúdo editorial dos locais em src/data/locations.json e configurei a pasta dist/ como saída de produção.
+O Mapa Cultural ROO é um site estático feito com React, Vite e Leaflet. A interface fica em src/, os dados editoriais dos locais em src/data/locations.json e a versão de produção é gerada em dist/.
 
 ## Dados e serviços
 
-- Selecionei e documentei no projeto os locais culturais e os textos de memória.
-- Para os pontos de interesse, consultei dados comunitários do OpenStreetMap por meio do Overpass. O navegador valida e normaliza as respostas e mantém um cache local temporário.
-- Usei tiles públicos do OpenStreetMap e mantive a atribuição visível no mapa.
-- Deixei os links para fotos, direções e registros originais abrirem serviços externos. Não copio avaliações do Google nem incorporo fotos dos estabelecimentos.
-- Pausei o formulário: a aplicação não transmite nem armazena relatos.
+- Os locais culturais e seus textos de memória são mantidos no projeto.
+- Os pontos de interesse são consultados sob demanda em dados comunitários do OpenStreetMap, usando o serviço Overpass. A aplicação valida e normaliza as respostas e mantém um cache temporário no navegador.
+- O mapa usa tiles públicos do OpenStreetMap e exibe a atribuição exigida.
+- Links para fotos, direções e registros originais abrem serviços externos. O site não copia avaliações do Google nem incorpora fotos de estabelecimentos.
+- O formulário de contribuições está pausado; relatos não são enviados nem armazenados.
 
 ## Privacidade e disponibilidade
 
-A versão atual do frontend não precisa de chave privada ou variável de ambiente. Ao consultar o Overpass, o navegador envia uma solicitação geográfica ao provedor; não envia o texto digitado pelo visitante. A disponibilidade e os limites desses serviços são definidos por terceiros, e os dados do OpenStreetMap podem estar incompletos ou desatualizados.
+A versão atual não precisa de chaves privadas ou variáveis de ambiente. A consulta ao Overpass envia uma solicitação geográfica ao serviço, sem o texto digitado no formulário. A disponibilidade e os limites desses serviços dependem de terceiros, e os dados do OpenStreetMap podem estar incompletos ou desatualizados.
 
-Se eu reativar o envio de contribuições, vou encaminhá-lo por uma função no servidor e guardar endereço e credenciais como variáveis privadas da hospedagem. Registrei os requisitos em [PLANO_PUBLICACAO_BACKEND.md](PLANO_PUBLICACAO_BACKEND.md).
+Para reativar o envio de contribuições, será necessário encaminhá-lo por uma função no servidor. O endereço de destino e as credenciais do provedor devem ficar em variáveis privadas da hospedagem. Os requisitos estão em [PLANO_PUBLICACAO_BACKEND.md](PLANO_PUBLICACAO_BACKEND.md).
