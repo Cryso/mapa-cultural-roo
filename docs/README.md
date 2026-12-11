@@ -1,10 +1,10 @@
-# Documentação do Mapa Cultural ROO
+# Documentação
 
-Organizei aqui os documentos que explicam como desenvolvi, publiquei e revisei o projeto:
+Estes guias reúnem as informações necessárias para entender, executar, publicar e revisar o Mapa Cultural ROO:
 
-- [Como organizei a aplicação](ARQUITETURA.md): tecnologias, dados externos e limites.
-- [Publicação na Vercel](IMPLANTACAO_VERCEL.md): configuração, endereço publicado e roteiro de conferência.
-- [Segurança e validações](SEGURANCA_E_VALIDACAO.md): verificações que executei, resultados e limites.
-- [Contribuições no futuro](PLANO_PUBLICACAO_BACKEND.md): por que pausei o formulário e o que falta para reativar o envio.
-- [Diário do projeto](../PROGRESSO.md): decisões, marcos e próximos passos para a continuidade e o relatório de extensão.
+- [Arquitetura](ARQUITETURA.md): tecnologias, organização dos dados e serviços externos.
+- [Publicação na Vercel](IMPLANTACAO_VERCEL.md): configuração e roteiro para conferir uma implantação.
+- [Segurança e validações](SEGURANCA_E_VALIDACAO.md): comandos disponíveis, verificações realizadas e limites.
+- [Contribuições](PLANO_PUBLICACAO_BACKEND.md): estado do formulário e requisitos para reativar o envio.
+- [Acompanhamento do projeto](../PROGRESSO.md): estado atual e próximos passos.
 - [Avisos e licenças](../THIRD_PARTY_NOTICES.md): créditos e termos dos componentes de terceiros.
