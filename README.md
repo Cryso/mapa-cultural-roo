@@ -4,49 +4,46 @@
 
 **[Acesse o site](https://mapa-cultural-roo.vercel.app/)**
 
-Criei este projeto de extensão para reunir, em um mapa acessível, espaços culturais, patrimônios, pontos de memória e locais de interesse de Rondonópolis, Mato Grosso. A proposta é valorizar a história e a identidade local e facilitar a descoberta da cidade, em diálogo com o ODS 11 — Cidades e Comunidades Sustentáveis.
+Projeto de extensão para descobrir espaços culturais, patrimônios, memórias e locais de interesse de Rondonópolis, Mato Grosso. O mapa valoriza a história e a identidade local e se relaciona ao ODS 11 — Cidades e Comunidades Sustentáveis.
 
-## O que já funciona
+## Recursos
 
 - Mapa interativo com pontos culturais, informações históricas e fontes.
-- Alternância para pontos de interesse, com busca e filtros por categoria.
-- Consulta de dados comunitários do OpenStreetMap por meio do Overpass.
+- Visualização separada para pontos de interesse, com busca e filtros por categoria.
+- Consulta de dados comunitários do OpenStreetMap pelo serviço Overpass.
 - Lista paginada, agrupamento de marcadores, zoom e popups informativos.
 - Seção de memórias locais e navegação responsiva.
 - Cabeçalhos de segurança configurados para a hospedagem na Vercel.
 
-## Executar no computador
+## Executar localmente
 
-Preciso do Node.js instalado. No PowerShell, estes comandos evitam o bloqueio do script npm.ps1:
+É necessário ter o Node.js instalado. No PowerShell, use npm.cmd para evitar o bloqueio do script npm.ps1:
 
     npm.cmd install
     npm.cmd run dev
 
-O Vite mostra no terminal o endereço local para abrir no navegador. Para gerar a versão de produção:
+O Vite mostra no terminal o endereço local para abrir no navegador. Para gerar e conferir a versão de produção:
 
     npm.cmd run build
-
-### Conferir a versão compilada
-
     npm.cmd run preview
 
-As verificações de código e segurança estão descritas em [docs/SEGURANCA_E_VALIDACAO.md](docs/SEGURANCA_E_VALIDACAO.md).
+Os comandos de validação estão em [docs/SEGURANCA_E_VALIDACAO.md](docs/SEGURANCA_E_VALIDACAO.md).
 
 ## Contribuições
 
-Deixei o envio de contribuições pausado. O site não envia nem armazena o que é escrito no formulário e não contém endereço de e-mail de destino. Registrei em [docs/PLANO_PUBLICACAO_BACKEND.md](docs/PLANO_PUBLICACAO_BACKEND.md) o que será necessário para reativar essa função com segurança.
+O envio está pausado. O site não envia nem armazena o conteúdo preenchido no formulário e não tem endereço de e-mail de destino configurado. Os requisitos para reativar a função com segurança estão em [docs/PLANO_PUBLICACAO_BACKEND.md](docs/PLANO_PUBLICACAO_BACKEND.md).
 
 ## Documentação
 
-- [Diário do projeto](PROGRESSO.md)
-- [Como organizei a aplicação](docs/ARQUITETURA.md)
+- [Acompanhamento do projeto](PROGRESSO.md)
+- [Arquitetura](docs/ARQUITETURA.md)
 - [Publicação na Vercel](docs/IMPLANTACAO_VERCEL.md)
 - [Segurança e validações](docs/SEGURANCA_E_VALIDACAO.md)
-- [Requisitos para reativar contribuições](docs/PLANO_PUBLICACAO_BACKEND.md)
+- [Reativação de contribuições](docs/PLANO_PUBLICACAO_BACKEND.md)
 - [Avisos e licenças de terceiros](THIRD_PARTY_NOTICES.md)
 
-O mapa usa dados e tiles do OpenStreetMap. Os pontos de interesse podem estar incompletos ou desatualizados; confirme as informações antes de visitar.
+Os dados e os mapas-base vêm do OpenStreetMap. Os pontos podem estar incompletos ou desatualizados; vale confirmar as informações antes da visita.
 
 ## Créditos
 
-Mantenho os créditos do OpenStreetMap visíveis no mapa. Os avisos e licenças dos ícones estão em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+A atribuição ao OpenStreetMap permanece visível no mapa. Os avisos e as licenças dos ícones estão em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
