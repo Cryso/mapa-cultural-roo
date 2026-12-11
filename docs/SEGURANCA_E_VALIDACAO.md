@@ -1,40 +1,39 @@
 # Segurança e validações
 
-## O que revisei
+## Escopo
 
-Revisei a interface estática, a validação de dados do OpenStreetMap e do cache, os links externos, a ausência de dados de envio no bundle e os cabeçalhos configurados para a Vercel. Pausei o formulário; por isso, não há API própria, login, banco de dados ou fluxo de moderação para testar.
+O site é estático e não tem endpoint de contribuições, autenticação, banco de dados ou fluxo de moderação. O formulário está pausado, e não há endereço de e-mail de destino no código público.
 
-As verificações abaixo são testes automatizados locais e uma revisão defensiva do código. Elas não equivalem a uma certificação, a uma auditoria independente nem a um pentest completo de infraestrutura. Em 11/12/2026, também conferi a resposta HTTP e a interface publicada. Ainda falta verificar o layout em uma tela estreita.
+As verificações deste projeto ajudam a encontrar erros comuns, mas não são uma certificação, uma auditoria independente nem um pentest completo da infraestrutura.
 
-## Como repetir as verificações
+## Repetir as verificações
 
-Execute na raiz do projeto em PowerShell:
+Na raiz do projeto, execute no PowerShell:
 
     npm.cmd run lint
     npm.cmd run build
     npm.cmd run security:check
     npm.cmd audit --audit-level=low
 
-Execute security:check depois do build. O script verifica protocolos perigosos, credenciais em URLs, dados OSM e cache adulterados, coordenadas inválidas, formato permitido para ícones SVG, ausência de endereço ou destino de envio no código público e cabeçalhos esperados na configuração da Vercel.
+Execute security:check depois do build. O script procura protocolos perigosos, credenciais em URLs, respostas e cache OSM adulterados, coordenadas inválidas, SVG fora do formato permitido, endereço de envio no código público e cabeçalhos ausentes na configuração da Vercel.
 
-## Resultados registrados em 11/12/2026
+## Verificações já realizadas
 
-Usei Node.js v26.14.0 e npm 11.21.3:
+Na validação registrada para a versão revisada:
 
-- npm.cmd run lint: concluído sem avisos do linter.
-- npm.cmd run build: concluído e gerou a pasta dist.
-- npm.cmd run security:check: aprovado para os casos definidos neste repositório.
-- npm.cmd audit --audit-level=low: nenhuma vulnerabilidade conhecida nas dependências verificadas.
-- Não encontrei endereço de envio, identificador do serviço anterior, segredo ou caminho local nos arquivos versionáveis.
-- Na implantação conferida, recebi HTTP 200 por HTTPS e os cabeçalhos CSP, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy, Permissions-Policy e HSTS.
-- O mapa cultural carregou; a consulta de pontos de interesse mostrou 96 registros comunitários do OpenStreetMap naquele momento; a contribuição aparecia como pausada.
-- A versão conferida estava no repositório [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo), commit 86a603f3532a90a4b32b39e453e392fd9814de9e.
+- lint terminou sem avisos.
+- build gerou a pasta dist.
+- security:check passou nos casos definidos pelo projeto.
+- npm audit não encontrou vulnerabilidades conhecidas nas dependências verificadas.
+- Não foram encontrados endereço de envio, identificador do serviço anterior, segredo ou caminho local nos arquivos versionáveis.
+- O site publicado respondeu por HTTPS, com HTTP 200 e os cabeçalhos CSP, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy e HSTS.
+- O mapa cultural carregou, a consulta ao OpenStreetMap retornou resultados e o formulário informou que o envio estava pausado.
 
-Esses resultados descrevem o código e a resposta observados em 11/12/2026. Repita as verificações depois de mudanças em código, dependências ou cabeçalhos.
+Esses resultados se referem à versão verificada. Repita os comandos depois de mudanças no código, nas dependências ou nos cabeçalhos.
 
-## O que ainda preciso conferir
+## Limites e próximos cuidados
 
-- Abrir o site em um celular ou em uma tela estreita.
-- Considerar que tiles e consultas Overpass dependem de serviços de terceiros. Um grande volume automatizado pode levar o provedor a limitar as consultas; o limite local não é uma proteção server-side contra abuso.
-- Não enviar spam nem gerar carga contra serviços públicos. O projeto não tem endpoint ativo de contribuição.
-- Se eu criar uma API para contribuições, testá-la em pré-produção com dados sintéticos, verificando autenticação, validação server-side, limites, idempotência, abuso automatizado, privacidade e retenção.
+- Ainda falta conferir a interface em um celular ou em uma tela estreita.
+- Tiles e consultas Overpass dependem de serviços externos e podem ser limitados ou ficar indisponíveis. O cache do navegador não protege o provedor contra abuso automatizado.
+- Não use serviços públicos para enviar spam nem para gerar carga.
+- Se houver uma API de contribuições, teste-a em pré-produção com dados sintéticos. Verifique validação no servidor, limites de frequência e tamanho, idempotência, abuso automatizado, privacidade e retenção.
