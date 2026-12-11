@@ -1,30 +1,30 @@
 # Contribuições: estado atual e próximos passos
 
-## Por que pausei o envio
+## Estado do formulário
 
-Mantive a seção de contribuições no projeto, mas pausei o envio. Nesta versão, a aplicação não transmite nem salva o conteúdo preenchido. Retirei o endereço de e-mail de destino e não implementei API, armazenamento ou moderação. Fiz essa escolha para manter a entrega simples e não expor um endereço ou deixar um formulário aparentemente funcional sem proteção no servidor.
+A seção de contribuições continua no site, mas o envio está pausado. O conteúdo preenchido não é enviado nem salvo. Não há endereço de e-mail de destino, API, armazenamento ou moderação nesta versão.
 
-O modo de pontos de interesse consulta o serviço público Overpass, que usa dados comunitários do OpenStreetMap. A resposta é limitada e validada pelo navegador e fica em cache local por até seis horas. Essa consulta geográfica não recebe o texto digitado no formulário.
+Essa configuração evita expor um endereço e impede que o formulário pareça funcional sem um serviço seguro no servidor.
 
 ## Hospedagem atual
 
-Publiquei o frontend estático na Vercel, conectado ao repositório GitHub. Configurei npm run build como comando e dist como pasta de saída; os cabeçalhos estão em vercel.json. Registrei o processo em [IMPLANTACAO_VERCEL.md](IMPLANTACAO_VERCEL.md).
+O frontend está publicado na Vercel e conectado ao repositório GitHub. A configuração usa npm run build como comando e dist como diretório de saída; os cabeçalhos estão em vercel.json. O processo de implantação está em [IMPLANTACAO_VERCEL.md](IMPLANTACAO_VERCEL.md).
 
-A versão publicada não exige variáveis de ambiente. Disponibilidade, limites e condições dos planos podem mudar; vou conferi-los na conta antes de qualquer nova implantação.
+A versão atual não precisa de variáveis de ambiente. Disponibilidade e limites dos planos de hospedagem e dos serviços externos podem mudar; confira as condições na conta antes de planejar a integração.
 
-## O que farei antes de reativar o envio
+## Antes de reativar o envio
 
 1. Escolher um provedor de e-mail e conferir seus limites e condições.
-2. Criar uma função no servidor, por exemplo POST /api/contribution, para validar e encaminhar os relatos.
-3. Guardar o endereço de destino e as credenciais do provedor somente em variáveis privadas da hospedagem. Não colocá-los em VITE_*, HTML, JavaScript do navegador, exemplos reais ou no GitHub.
-4. Validar no servidor o tamanho e os campos permitidos, normalizar os dados e escapar o conteúdo da mensagem.
-5. Adicionar proteção contra abuso no servidor: limite de frequência e tamanho, validação de origem e um mecanismo anti-automação validado no servidor. Um bloqueio feito apenas no navegador pode ser contornado.
-6. Evitar reenvios duplicados com idempotência ou estado de processamento e informar claramente sucesso, falha ou resultado incerto.
-7. Definir aviso de privacidade, retenção, acesso à caixa de entrada e procedimento de exclusão antes de receber relatos reais.
+2. Criar uma função no servidor, por exemplo POST /api/contribution, para validar e encaminhar relatos.
+3. Guardar o endereço de destino e as credenciais do provedor somente em variáveis privadas da hospedagem. Não usar variáveis VITE_*, HTML, JavaScript do navegador, exemplos reais ou arquivos versionados para esses dados.
+4. Validar no servidor os campos permitidos e o tamanho da mensagem, normalizar os dados e escapar o conteúdo enviado por e-mail.
+5. Adicionar proteção contra abuso no servidor: limites de frequência e tamanho, validação de origem e um mecanismo anti-automação validado pelo próprio servidor. Um bloqueio feito apenas no navegador pode ser contornado.
+6. Evitar mensagens duplicadas com idempotência ou estado de processamento e informar claramente sucesso, falha ou resultado incerto.
+7. Definir aviso de privacidade, prazo de retenção, acesso à caixa de entrada e procedimento de exclusão antes de receber relatos reais.
 8. Testar em pré-produção com dados sintéticos, sem enviar mensagens a pessoas externas.
 
-Quando eu definir o serviço de recebimento e a função de servidor, poderei configurar o endereço institucional como variável privada. Assim, ele não ficará exposto no bundle público nem no inspetor do navegador.
+Depois de criar e validar a função no servidor, o endereço institucional poderá ser configurado como variável privada da hospedagem, sem aparecer no bundle público ou nas ferramentas do navegador.
 
 ## Mapas e imagens
 
-Usei tiles do OpenStreetMap e dados comunitários via Overpass; mantive as atribuições visíveis na interface. Os popups não incorporam fotos. O botão de busca abre uma pesquisa externa no Google Maps.
+O mapa usa tiles do OpenStreetMap e consulta dados comunitários pelo Overpass; as atribuições permanecem visíveis na interface. Os popups não incorporam fotos. O botão de busca abre uma pesquisa externa no Google Maps.
