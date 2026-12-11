@@ -2,6 +2,8 @@
 
 Aplicação web para explorar espaços culturais, patrimônios, histórias e pontos de interesse de Rondonópolis, Mato Grosso. A interface usa React, Vite e Leaflet; os pontos de interesse são consultados em dados públicos do OpenStreetMap.
 
+Versão publicada: [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/).
+
 ## Requisitos e execução
 
 Instale Node.js e npm. No PowerShell do Windows, use `npm.cmd` caso a política de execução bloqueie `npm.ps1`:

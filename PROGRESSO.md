@@ -2,7 +2,7 @@
 
 ## Situação em 11/12/2026
 
-O frontend está implementado e a revisão para publicação está em andamento. O destino escolhido é um repositório GitHub conectado à Vercel; a criação e a implantação ainda dependem da confirmação final de publicação e do acesso autenticado à Vercel.
+O frontend está implementado, revisado e publicado em [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/). O código e a documentação estão no repositório público [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo), na branch `main`, conectada à Vercel.
 
 O envio de contribuições está pausado. O projeto não contém endereço de destino, endpoint, backend de moderação ou armazenamento de relatos; o formulário informa que não está enviando dados.
 
@@ -23,7 +23,8 @@ O envio de contribuições está pausado. O projeto não contém endereço de de
 - Documentação organizada em `docs/`, incluindo arquitetura, hospedagem Vercel, validação de segurança, estado das contribuições e avisos de terceiros.
 - Validações em 11/12/2026: lint e build concluídos sem erros; teste defensivo aprovado; `npm audit --audit-level=low` retornou zero vulnerabilidades conhecidas.
 - O build gera JavaScript de 428,32 kB (130,79 kB gzip). O teste de pré-publicação verificou configuração Vercel, XSS em dados OSM/cache, protocolos de URL e ausência de endereço/destino de envio no bundle.
-- O repositório remoto, commit de publicação e conferência de HTTP ainda serão registrados após a confirmação e implantação.
+- Publicação Vercel em produção em 11/12/2026: commit `cd079d14433e0acda8f7abe80f4fc2804e96ea4b` (`Prepare Mapa Cultural ROO for publication`). Resposta HTTPS HTTP `200`, cabeçalhos de segurança presentes, mapa cultural carregado e 96 registros comunitários OSM carregados ao alternar para pontos de interesse.
+- O formulário continua pausado e a interface explica que não envia nem armazena contribuições.
 
 ## Histórico resumido
 
@@ -36,6 +37,6 @@ O envio de contribuições está pausado. O projeto não contém endereço de de
 
 - Rever dados e coordenadas aproximadas antes de usar como orientação oficial; confirmar acessos e funcionamento presencialmente.
 - OpenStreetMap/Overpass são serviços comunitários externos, podem ter dados incompletos ou indisponibilidade. A aplicação não armazena avaliações Google nem fotos de estabelecimentos.
-- As verificações locais não substituem auditoria independente. Após publicar, conferir HTTPS, cabeçalhos reais, console, mapa e layout móvel, conforme o roteiro documentado.
+- As verificações locais não substituem auditoria independente. Ainda falta conferir o layout em celular ou tela estreita, conforme o roteiro documentado.
 - Se o formulário voltar a enviar relatos, criar um endpoint server-side com proteção contra abuso, idempotência, tratamento de privacidade e destino configurado somente na hospedagem.
-- Registrar URL implantada, commit e evidências de validação no relatório de extensão.
+- Registrar a URL implantada, o commit e as evidências de validação no relatório de extensão.
