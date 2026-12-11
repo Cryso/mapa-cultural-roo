@@ -1,44 +1,41 @@
-# Implantação na Vercel
+# Publicação na Vercel
 
-## Publicação atual
+## Site publicado
 
-- Site: [https://mapa-cultural-roo.vercel.app/](https://mapa-cultural-roo.vercel.app/)
+- Site: [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/)
 - Repositório: [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo)
-- Branch de produção: `main`
-- Commit publicado: `cd079d14433e0acda8f7abe80f4fc2804e96ea4b` (`Prepare Mapa Cultural ROO for publication`)
-- Publicado em: 11/12/2026
-- O projeto foi importado da branch `main`; a integração Git da Vercel publica novos commits nessa branch.
+- Branch de produção: main
+- Na conferência registrada em 11/12/2026, a implantação estava no commit 86a603f3532a90a4b32b39e453e392fd9814de9e.
+- Conectei a branch main à Vercel para que novos commits gerem implantações automaticamente.
 
-## Configuração do projeto
+## Configuração que usei
 
-1. Importe o repositório GitHub `Cryso/mapa-cultural-roo` na conta Vercel.
+1. Importe o repositório GitHub Cryso/mapa-cultural-roo para a Vercel.
 2. Mantenha a raiz do projeto no diretório padrão do repositório.
-3. Use `npm run build` como comando de build e `dist` como diretório de saída. Esses valores também estão declarados em `vercel.json`.
-4. Não configure variáveis de ambiente para a versão atual: o frontend é estático e não contém serviço de envio.
-5. Publique e confirme que a URL gerada abre em HTTPS.
+3. Configure npm run build como comando de build e dist como diretório de saída. Também registrei esses valores em vercel.json.
+4. Não configure variáveis de ambiente para a versão atual: o frontend é estático e não envia contribuições.
+5. Publique e confirme que o endereço abre por HTTPS.
 
-Com a integração Git ativa, novos commits na branch de produção geram uma implantação, e outras branches podem gerar prévias. Confirme a branch de produção e os recursos disponíveis no plano atual da conta.
+Com a integração Git ativa, commits novos na branch de produção criam uma implantação; outras branches podem gerar prévias. Confirme a branch de produção e os recursos disponíveis no plano atual da conta.
 
-## Conferência inicial em produção
+## O que conferi em 11/12/2026
 
-Conferência realizada em 11/12/2026:
+- A página respondeu por HTTPS com HTTP 200 e carregou o HTML da aplicação.
+- A resposta incluiu Content-Security-Policy, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy, Permissions-Policy e Strict-Transport-Security.
+- O mapa cultural carregou. Ao mudar para pontos de interesse, a consulta ao OpenStreetMap mostrou 96 registros comunitários naquele momento.
+- A página informou que o envio de contribuições estava pausado.
 
-- A página respondeu por HTTPS com HTTP `200` e carregou o HTML da aplicação.
-- Foram recebidos `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` e `Strict-Transport-Security`.
-- O mapa cultural carregou; a troca para pontos de interesse consultou o OpenStreetMap e exibiu 96 registros comunitários no momento da verificação.
-- A página informou que o formulário de contribuições continua pausado.
+## Como conferir uma nova publicação
 
-## Roteiro de conferência após publicar
+- Abra o site em uma janela anônima e em um celular ou tela estreita.
+- Confira mapa, alternância entre modos, filtros, paginação, popups, links e atribuição do OpenStreetMap.
+- Em Ferramentas do Desenvolvedor → Rede, confira se a resposta da página inclui os cabeçalhos de segurança configurados.
+- Confirme no console que os tiles do OpenStreetMap e a consulta Overpass carregam sem erro de CSP.
+- Confirme que o formulário informa que o envio está pausado.
+- Anote o endereço, o commit, a data e o resultado no relatório de extensão.
 
-- Abra a URL em janela anônima e em um celular ou tela estreita.
-- Confirme mapa, alternância entre pontos culturais e interesses, filtros, paginação, popups, links e atribuição OpenStreetMap.
-- Em Ferramentas do Desenvolvedor → Rede, confira se a resposta do documento contém `Content-Security-Policy`, `X-Content-Type-Options`, `X-Frame-Options` e `Referrer-Policy`.
-- Confirme no console que o tile OpenStreetMap e a consulta Overpass carregam sem erro de CSP.
-- Confirme que o formulário informa claramente que o envio está pausado.
-- Registre a URL, o commit, a data e o resultado dessas verificações no relatório de extensão.
+## Atualizar ou retornar uma versão
 
-## Atualizações e retorno
+Para atualizar o site, envie um commit à branch configurada como produção. Se uma implantação apresentar erro, selecione uma implantação anterior em Vercel → Deployments e use a opção de promover ou retornar a essa versão. Depois, corrija o código e publique novamente.
 
-Uma atualização pode ser publicada ao enviar um commit para a branch configurada como produção. Se uma implantação apresentar erro, selecione a implantação anterior em Vercel → Deployments e use a opção de promoção/retorno da plataforma; corrija o código e publique novamente.
-
-Planos gratuitos e limites podem mudar. A hospedagem pública exige uma conta e permissões GitHub/Vercel válidas. Não inclua tokens, credenciais ou dados pessoais nos commits.
+Os planos gratuitos e seus limites podem mudar. Antes de publicar, confira as condições atuais na conta. Não inclua tokens, credenciais ou dados pessoais nos commits.

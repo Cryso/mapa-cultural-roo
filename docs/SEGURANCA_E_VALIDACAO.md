@@ -1,42 +1,40 @@
-# Segurança e validação
+# Segurança e validações
 
-## Escopo
+## O que revisei
 
-Esta revisão cobre a interface estática, a validação de dados OSM/cache, links externos, ausência de dados de envio no bundle e configuração de cabeçalhos Vercel. O formulário está pausado e não existe API própria, login, banco de dados ou fluxo de moderação para testar.
+Revisei a interface estática, a validação de dados do OpenStreetMap e do cache, os links externos, a ausência de dados de envio no bundle e os cabeçalhos configurados para a Vercel. Pausei o formulário; por isso, não há API própria, login, banco de dados ou fluxo de moderação para testar.
 
-Os testes abaixo são verificações automatizadas locais e revisão defensiva do código. Não constituem certificação, auditoria independente nem pentest de infraestrutura. A versão publicada em [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/) recebeu uma conferência básica de HTTP e interface em 11/12/2026; ainda falta verificar o layout em tela estreita.
+As verificações abaixo são testes automatizados locais e uma revisão defensiva do código. Elas não equivalem a uma certificação, a uma auditoria independente nem a um pentest completo de infraestrutura. Em 11/12/2026, também conferi a resposta HTTP e a interface publicada. Ainda falta verificar o layout em uma tela estreita.
 
-## Verificações locais
+## Como repetir as verificações
 
 Execute na raiz do projeto em PowerShell:
 
-```powershell
-npm.cmd run lint
-npm.cmd run build
-npm.cmd run security:check
-npm.cmd audit --audit-level=low
-```
+    npm.cmd run lint
+    npm.cmd run build
+    npm.cmd run security:check
+    npm.cmd audit --audit-level=low
 
-`security:check` deve ser executado depois do build. O script testa rejeição de protocolos perigosos, credenciais em URL, dados OSM e cache adulterados, coordenadas inválidas, formato permitido para ícones SVG, ausência de destino/e-mail de envio no código público e presença dos cabeçalhos esperados na configuração da Vercel.
+Execute security:check depois do build. O script verifica protocolos perigosos, credenciais em URLs, dados OSM e cache adulterados, coordenadas inválidas, formato permitido para ícones SVG, ausência de endereço ou destino de envio no código público e cabeçalhos esperados na configuração da Vercel.
 
-## Evidência desta revisão
+## Resultados registrados em 11/12/2026
 
-Verificações locais executadas em 11/12/2026 com Node.js `v26.14.0` e npm `11.21.3`:
+Usei Node.js v26.14.0 e npm 11.21.3:
 
-- `npm.cmd run lint`: passou, sem avisos do linter.
-- `npm.cmd run build`: passou; saída de produção gerada em `dist`.
-- `npm.cmd run security:check`: passou com os casos definidos neste repositório.
-- `npm.cmd audit --audit-level=low`: zero vulnerabilidades conhecidas nas dependências verificadas.
-- Conferência do conteúdo público: sem e-mail de envio, identificador de serviço antigo, segredo ou caminho local nos arquivos versionáveis.
-- Produção em 11/12/2026: HTTP `200` por HTTPS; presentes CSP, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` e HSTS.
-- Interface em produção: mapa cultural carregado; alternância para interesses consultou o OpenStreetMap e mostrou 96 registros comunitários; contribuição identificada como pausada.
-- Repositório e versão publicados: [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo), commit `cd079d14433e0acda8f7abe80f4fc2804e96ea4b`.
+- npm.cmd run lint: concluído sem avisos do linter.
+- npm.cmd run build: concluído e gerou a pasta dist.
+- npm.cmd run security:check: aprovado para os casos definidos neste repositório.
+- npm.cmd audit --audit-level=low: nenhuma vulnerabilidade conhecida nas dependências verificadas.
+- Não encontrei endereço de envio, identificador do serviço anterior, segredo ou caminho local nos arquivos versionáveis.
+- Na implantação conferida, recebi HTTP 200 por HTTPS e os cabeçalhos CSP, X-Content-Type-Options: nosniff, X-Frame-Options: DENY, Referrer-Policy, Permissions-Policy e HSTS.
+- O mapa cultural carregou; a consulta de pontos de interesse mostrou 96 registros comunitários do OpenStreetMap naquele momento; a contribuição aparecia como pausada.
+- A versão conferida estava no repositório [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo), commit 86a603f3532a90a4b32b39e453e392fd9814de9e.
 
-Os resultados são específicos ao código e à resposta observados em 11/12/2026; repita as verificações após mudanças de código, dependências ou cabeçalhos.
+Esses resultados descrevem o código e a resposta observados em 11/12/2026. Repita as verificações depois de mudanças em código, dependências ou cabeçalhos.
 
-## Limites e testes pendentes
+## O que ainda preciso conferir
 
-- Conferir o layout em um celular ou tela estreita.
-- A disponibilidade e os limites de tiles/Overpass dependem de terceiros. Um grande volume automatizado ainda pode causar bloqueio pelo provedor; a limitação local não é controle de abuso server-side.
-- Não testar carga contra serviços públicos, enviar spam nem gerar envios de e-mail. Não há endpoint de contribuição ativo.
-- Se uma API de contribuição for criada, testar autenticação, validação server-side, limites, idempotência, abuso automatizado, privacidade e retenção em pré-produção, usando destinatário e dados sintéticos controlados.
+- Abrir o site em um celular ou em uma tela estreita.
+- Considerar que tiles e consultas Overpass dependem de serviços de terceiros. Um grande volume automatizado pode levar o provedor a limitar as consultas; o limite local não é uma proteção server-side contra abuso.
+- Não enviar spam nem gerar carga contra serviços públicos. O projeto não tem endpoint ativo de contribuição.
+- Se eu criar uma API para contribuições, testá-la em pré-produção com dados sintéticos, verificando autenticação, validação server-side, limites, idempotência, abuso automatizado, privacidade e retenção.
