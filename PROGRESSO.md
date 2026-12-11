@@ -1,40 +1,35 @@
-# Diário do projeto — Mapa Cultural ROO
+# Acompanhamento do projeto
 
-Mantenho este arquivo como um resumo do caminho do projeto, das decisões que tomei e do que ainda falta fazer. Ele também me ajuda a recuperar o contexto entre sessões e a reunir evidências para o relatório de extensão. Os detalhes técnicos e os resultados das verificações ficam nos documentos de docs/.
+Resumo do estado atual, das principais decisões e do que falta para dar continuidade ao Mapa Cultural ROO.
 
-## Estado em 11/12/2026
+## Situação atual
 
-Publiquei a aplicação em [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/) e deixei o repositório público em [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo), conectado à Vercel pela branch main.
+O site está publicado em [mapa-cultural-roo.vercel.app](https://mapa-cultural-roo.vercel.app/) e o código está no repositório público [Cryso/mapa-cultural-roo](https://github.com/Cryso/mapa-cultural-roo). A branch main está conectada à Vercel.
 
-O envio de contribuições está pausado. Retirei o endereço de destino e não há API, armazenamento ou moderação de relatos. O formulário informa isso a quem visita o site.
+O envio de contribuições está pausado. O formulário não transmite nem armazena relatos; não há API, banco de dados, moderação ou endereço de e-mail configurado.
 
-## O que construí
+## O que o projeto oferece
 
-- Reuni 11 pontos culturais de Rondonópolis com textos, fontes e informações históricas.
-- Criei uma segunda visualização para pontos de interesse, alimentada por dados do OpenStreetMap consultados sob demanda.
-- Organizei filtros, busca, lista paginada, marcadores agrupados e popups no mapa.
-- Acrescentei memórias locais, conteúdo de interesse turístico, o brasão municipal e ajustes para navegação em telas menores.
-- Preparei a implantação na Vercel e documentei as decisões de segurança e os limites do projeto.
+- Mapa com 11 pontos culturais de Rondonópolis, textos históricos e fontes.
+- Visualização separada de pontos de interesse consultados no OpenStreetMap.
+- Busca, filtros, paginação, agrupamento de marcadores, zoom e popups.
+- Seção de memórias locais, conteúdo de interesse turístico e navegação responsiva.
+- Brasão municipal e créditos dos dados cartográficos.
+- Configuração de hospedagem e cabeçalhos de segurança na Vercel.
 
-## Decisões que quero preservar
+## Decisões atuais
 
-- O conteúdo cultural é selecionado e revisado no próprio projeto; os pontos de interesse vêm de dados comunitários do OpenStreetMap e podem variar.
-- Não mostro fotos ilustrativas como se fossem imagens reais dos locais. O popup oferece uma busca externa de fotos.
-- Mantive o formulário visível, mas pausado, para não expor um endereço de e-mail nem depender de um envio sem proteção no navegador.
-- Não implementei backend de moderação nesta entrega. Se eu reativar o envio, farei isso no servidor e manterei o destino em configuração privada.
+- Os pontos culturais têm conteúdo selecionado e revisado no próprio projeto.
+- Os pontos de interesse vêm de dados comunitários do OpenStreetMap e podem variar ou estar incompletos.
+- O site não apresenta imagens genéricas como fotos reais dos locais; o popup oferece uma busca externa.
+- O formulário continua visível para explicar a situação, mas o envio permanece desativado.
+- Qualquer reativação do envio precisa passar por um endpoint no servidor; o endereço de destino deve ficar em configuração privada.
 
-## Caminho percorrido
+## Próximos passos
 
-- **03–05/12/2026:** configurei React, Vite e Leaflet e montei a base do mapa cultural.
-- **05–08/12/2026:** ajustei o mapa e a lista, incluí paginação, filtros e a consulta dinâmica de pontos de interesse.
-- **08–10/12/2026:** refinei popups e navegação e avaliei opções para receber contribuições. Depois, pausei o envio para manter o escopo simples e evitar expor o destino.
-- **11/12/2026:** revisei o código, fiz as validações documentadas e publiquei o site e a documentação no GitHub e na Vercel.
+- Conferir a experiência em um celular ou em uma tela estreita.
+- Validar nomes, endereços e coordenadas com fontes locais antes de apresentar o mapa como orientação oficial.
+- Reunir o endereço do site, as decisões e as evidências de validação para o relatório de extensão.
+- Se o envio de contribuições voltar, criar e testar o backend antes de receber relatos reais.
 
-## O que falta
-
-- Conferir o site em um celular ou em uma tela estreita e registrar o resultado.
-- Revisar nomes, endereços e coordenadas com fontes locais antes de tratar o mapa como orientação oficial.
-- Levar para o relatório de extensão o endereço publicado, as decisões do projeto e as evidências reunidas em [docs/SEGURANCA_E_VALIDACAO.md](docs/SEGURANCA_E_VALIDACAO.md).
-- Se eu decidir reabrir contribuições, criar e testar um endpoint no servidor antes de coletar relatos reais.
-
-Tiles e dados do OpenStreetMap, assim como o serviço Overpass, dependem de provedores externos. Eles podem ter limites, indisponibilidade ou informações incompletas.
+Os tiles e os dados do OpenStreetMap, além do serviço Overpass, dependem de provedores externos. Eles podem ter limites, indisponibilidade ou informações incompletas.
